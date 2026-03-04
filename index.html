@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دورة مراجعة الثلاثي الثاني | الأولى ثانوي</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+:root {
+    --primary-color: #0f172a;
+    --accent-color: #d4af37;
+    --text-light: #f8fafc;
+    --gold-gradient: linear-gradient(45deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+}
+* {margin:0; padding:0; box-sizing:border-box; font-family: 'Cairo', sans-serif;}
+body {background: #0b0f19; color: var(--text-light); line-height: 1.6; overflow-x: hidden;}
+
+header {
+    background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.free-badge {
+    background: var(--gold-gradient);
+    color: #000;
+    padding: 6px 20px;
+    border-radius: 50px;
+    font-weight: 900;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    margin-bottom: 15px;
+    color: var(--accent-color);
+    font-weight: 900;
+}
+
+header p {font-size: 1.1rem; max-width: 800px; margin: 0 auto 20px;}
+
+.event-info {
+    color: var(--accent-color);
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.btn {
+    background: var(--gold-gradient);
+    color: #000;
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: 800;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {transform: scale(1.05);}
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.benefit {
+    background: #1e293b;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.benefit i {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+#registration {
+    background: #0f172a;
+    padding: 80px 20px;
+}
+
+form {
+    background: #f8fafc;
+    padding: 30px;
+    border-radius: 30px;
+    max-width: 550px;
+    margin: 0 auto;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 1rem;
+}
+
+#successMsg {
+    display: none;
+    margin-top: 15px;
+    color: var(--accent-color);
+    font-weight: bold;
+    text-align:center;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 0.9rem;
+    opacity: 0.6;
+    background: #070a13;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="free-badge">مراجعة الثلاثي الثاني | الأولى ثانوي</div>
+
+<h1>مراجعة شاملة للأشعة والدوال المرجعية</h1>
+
+<p>
+دورة مجانية خاصة بمراجعة امتحانات الثلاثي الثاني في الرياضيات.
+سنركز على فهم الأشعة والدوال المرجعية مع تمارين نموذجية مشابهة للامتحان.
+</p>
+
+<div class="event-info">
+📅 الجمعة 6 مارس | ⏰ الساعة 3 مساءً <br>
+💻 الحصة عبر Google Meet <br>
+📝 الملخصات والتمارين عبر Google Classroom <br><br>
+🎥 سيتم نشر فيديو على الصفحة يشرح كيفية استخدام Google Meet و Google Classroom قبل بداية الدورة.
+</div>
+
+<a href="#registration" class="btn">سجل الآن</a>
+</header>
+
+<section class="benefits">
+
+<div class="benefit">
+<i class="fas fa-laptop-house"></i>
+<h3>حصة مباشرة تفاعلية</h3>
+<p>مراجعة مباشرة عبر Google Meet مع شرح مفصل وإمكانية طرح الأسئلة.</p>
+</div>
+
+<div class="benefit">
+<i class="fas fa-folder-open"></i>
+<h3>ملخصات منظمة</h3>
+<p>جميع الدروس والتمارين متوفرة على Google Classroom للتحميل والمراجعة في أي وقت.</p>
+</div>
+
+<div class="benefit">
+<i class="fas fa-trophy"></i>
+<h3>تحضير فعلي للامتحان</h3>
+<p>نماذج تمارين مشابهة للامتحان مع طريقة الحل النموذجية ونصائح مهمة للتنقيط.</p>
+</div>
+
+</section>
+<section id="registration">
+<form id="regForm">
+<h3>سجل الآن في دورة المراجعة</h3>
+<input type="text" name="entry.920733573" placeholder="الاسم الكامل" required>
+<input type="email" name="entry.1411595468" placeholder="البريد الإلكتروني" required>
+<input type="tel" name="entry.1913150530" placeholder="رقم الهاتف" required>
+<select id="branche" name="entry.832369865" required>
+    <option value="">اختر الشعبة</option>
+    <option value="علوم تجريبية"> جدع مشترك علوم وتكنولوجيا</option>
+    <option value="آداب وفلسفة">آداب وفلسفة</option>
+</select>
+<button type="submit" class="btn">تأكيد التسجيل</button>
+</form>
+<div id="successMsg">✅ تم التسجيل بنجاح! سيتم التواصل معك قريباً.</div>
+</section>
+
+<footer>
+&copy; 2026 دورة الرياضيات الاحترافية | نحو القمة بخطوات واثقة
+</footer>
+
+<script>
+const form = document.getElementById('regForm');
+const successMsg = document.getElementById('successMsg');
+
+form.addEventListener('submit', function(e){
+    e.preventDefault(); 
+
+    const url = 'https://docs.google.com/forms/d/e/1FAIpQLSc4PotewNtWnwmfM95r9JHxEh6z5oxyZsYELc7-YzFV9DyHpg/formResponse';
+
+    fetch(url, {
+        method: 'POST',
+        body: new FormData(form),
+        mode: 'no-cors'
+    }).then(() => {
+        successMsg.style.display = 'block';
+        form.reset();
+        setTimeout(()=> successMsg.style.display='none', 5000);
+    }).catch(() => {
+        alert('حدث خطأ أثناء الإرسال!');
+    });
+});
+</script>
+
+</body>
+</html>
